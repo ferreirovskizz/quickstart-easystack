@@ -1,0 +1,16 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace = 'org.firstinspires.ftc.teamcode'
+
+    packagingOptions {
+        jniLibs.useLegacyPackaging true
+    }
+}
+
+dependencies {
+    implementation project(':FtcRobotController')
+}
+
+apply from: '../build.dependencies.gradle'
+apply from: '../build.common.gradle'
