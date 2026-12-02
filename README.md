@@ -64,6 +64,13 @@ These live in `TeamCode/src/main/java/org/firstinspires/ftc/teamcode/examples` a
 | `ControlExamples` | `EasyPIDController`, `EasyPIDFController`, `EasyBangBangController`, `EasySquIDFController`, `EasyProfiledPID`, `EasyArmFeedforward`, `EasyElevatorFeedforward`, `EasySimpleMotorFeedforward`, `EasyFFController` |
 | `TankDriveExample` | `EasyDifferentialDrive` with arcade and tank control |
 | `KiwiDriveExample` | `EasyHolonomicDrive` field centric |
+| `SwerveDriveExample` | `EasySwerveDrivetrain`, `EasySwerveModule`, `EasyChassisSpeed`, `EasyAbsoluteAnalogEncoder`, positional `EasyCRServo`, X lock |
+| `VisionExamples` | `EasyCamera` (webcam ball detection and auto aim) |
+| `LimelightExample` | `EasyLimelight` (ball detection, AprilTags, latency) |
+| `StateSubsystemExample` | `EasyStateSubsystem` (the `IntakeStateMachine` enum state machine) |
+| `MotionProfileExample` | `EasyTrapezoidProfile`, `EasyTrapezoidProfileCommand` |
+| `SplineExample` | `EasyQuinticHermiteSpline`, `EasySplineParameterizer` |
+| `AdvancedCommandExamples` | `EasyMecanumDriveCommand`, `EasyAxisCommand`, `EasyRampCommand`, `EasyPulseCommand`, `EasySelectCommand`, `EasyWaitUntilStableCommand`, `EasyTelemetryCommand` |
 | `CommandExamples` | `EasyCommands` (sequence, parallel, race, deadline, either, runFor, startEnd), `EasyRoutine`, command decorators, `EasyTrigger` |
 | `GeometryAndTrajectoryExamples` | `EasyPose2d`, `EasyRotation2d`, `EasyTranslation2d`, `EasyVector2d`, `EasyTrajectoryGenerator`, `EasyTrajectoryConfig`, constraints |
 | `DashboardExamples` | `EasyDash` values, pose, shapes, actions, `@EasyTunable` |
