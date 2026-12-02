@@ -5,6 +5,8 @@ import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
 import org.firstinspires.ftc.robotcore.external.navigation.AngleUnit;
 
+import org.firstinspires.ftc.teamcode.examples.ExampleConfig;
+
 import dev.easyfamily.EasyStack.Commands.EasyCommands;
 import dev.easyfamily.EasyStack.components.EasyCommandComponent;
 import dev.easyfamily.EasyStack.components.EasySubsystemComponent;
@@ -29,6 +31,7 @@ public class QuickstartTeleOp extends EasyOpMode {
 
     @Override
     public void initialize() {
+        ExampleConfig.applyLicense();
         EasyMotor frontLeft = new EasyMotor(hardwareMap, "frontLeft").brakeMode();
         EasyMotor frontRight = new EasyMotor(hardwareMap, "frontRight").brakeMode();
         EasyMotor backLeft = new EasyMotor(hardwareMap, "backLeft").brakeMode();

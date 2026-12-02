@@ -6,11 +6,15 @@ A ready-to-open FTC project with the FTC SDK and the EasyStack library already s
 
 - `FtcRobotController`: the standard FTC SDK app module.
 - `TeamCode`: where your code goes. It already depends on EasyStack and contains the `quickstart` examples.
-- EasyStack `1.2.0`, added from Maven Central in `build.dependencies.gradle`:
+- EasyStack `1.2.1`, added from Maven Central in `build.dependencies.gradle`:
 
 ```groovy
-implementation 'io.github.ferreirovskizz:wintechlib:1.2.0'
+implementation 'io.github.ferreirovskizz:wintechlib:1.2.1'
 ```
+
+## License key
+
+From version 1.2.1 EasyStack needs a license key. Open `TeamCode/src/main/java/org/firstinspires/ftc/teamcode/examples/ExampleConfig.java` and replace `ES1-PASTE-YOUR-KEY-HERE` with your team's key. Every example calls `ExampleConfig.applyLicense()` first. In your own OpModes, call `EasyLicense.setKey("ES1-...")` at the start of `initialize()`.
 
 ## Getting started
 
@@ -47,6 +51,25 @@ TeleOp controls:
 
 The PID gains, the lift height (`HIGH`), the motor types and the IMU orientation are starting values. Tune them for your robot. When you are done with the examples, delete the `quickstart` folder and write your own code.
 
+## One example per area
+
+These live in `TeamCode/src/main/java/org/firstinspires/ftc/teamcode/examples` and appear on the Driver Station in the group **Examples**. Each one only needs the devices it uses, so run the ones that match your robot.
+
+| File | Classes shown |
+|---|---|
+| `UtilityExamples` | `EasyLowPassFilter`, `EasyMedianFilter`, `EasyMovingAverageFilter`, `EasySimpleKalmanFilter`, `EasySlewRateLimiter`, `EasyDebouncer`, `EasyEdgeDetector`, `EasyInterpLUT`, `EasyLoopTimer`, `EasyMathFunctions` |
+| `SensorExamples` | `EasyRevIMU`, `EasyRevDistanceSensor`, `EasyRevColorSensor`, `EasyDigitalDevice` |
+| `ServoExamples` | `EasyServo`, `EasyServoGroup`, `EasyCRServo` |
+| `MotorExamples` | `EasyMotor`, `EasyMotorGroup`, `EasyMotorType` |
+| `ControlExamples` | `EasyPIDController`, `EasyPIDFController`, `EasyBangBangController`, `EasySquIDFController`, `EasyProfiledPID`, `EasyArmFeedforward`, `EasyElevatorFeedforward`, `EasySimpleMotorFeedforward`, `EasyFFController` |
+| `TankDriveExample` | `EasyDifferentialDrive` with arcade and tank control |
+| `KiwiDriveExample` | `EasyHolonomicDrive` field centric |
+| `CommandExamples` | `EasyCommands` (sequence, parallel, race, deadline, either, runFor, startEnd), `EasyRoutine`, command decorators, `EasyTrigger` |
+| `GeometryAndTrajectoryExamples` | `EasyPose2d`, `EasyRotation2d`, `EasyTranslation2d`, `EasyVector2d`, `EasyTrajectoryGenerator`, `EasyTrajectoryConfig`, constraints |
+| `DashboardExamples` | `EasyDash` values, pose, shapes, actions, `@EasyTunable` |
+
+The mecanum drivetrain, subsystems and `EasyGamepad` are shown in the `quickstart` examples above.
+
 ## EasyDash
 
 EasyDash is the live dashboard that comes with EasyStack. With the robot running, connect your laptop to the robot network and open:
@@ -59,4 +82,4 @@ You will see your motors, sensors, subsystems and commands without writing any t
 
 ## License
 
-The FTC SDK parts are covered by `FIRST-LICENSE`. EasyStack is published under the MIT license.
+The FTC SDK parts are covered by `FIRST-LICENSE`. EasyStack is distributed through Maven Central and requires a license key.

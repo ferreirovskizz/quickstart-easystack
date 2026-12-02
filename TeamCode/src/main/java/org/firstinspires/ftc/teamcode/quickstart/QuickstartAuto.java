@@ -2,6 +2,8 @@ package org.firstinspires.ftc.teamcode.quickstart;
 
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 
+import org.firstinspires.ftc.teamcode.examples.ExampleConfig;
+
 import dev.easyfamily.EasyStack.Commands.EasyCommands;
 import dev.easyfamily.EasyStack.components.EasyCommandComponent;
 import dev.easyfamily.EasyStack.components.EasySubsystemComponent;
@@ -19,6 +21,7 @@ public class QuickstartAuto extends EasyOpMode {
 
     @Override
     public void initialize() {
+        ExampleConfig.applyLicense();
         drive = new EasyMecanumDrive(
                 new EasyMotor(hardwareMap, "frontLeft"),
                 new EasyMotor(hardwareMap, "frontRight"),
