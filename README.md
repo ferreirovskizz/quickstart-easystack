@@ -1,11 +1,13 @@
-# EasyStack Starter
+# EasyStack Quickstart
 
-A ready-to-open FTC project with the FTC SDK and the EasyStack library already set up, plus a few small example OpModes. Download it, open it in Android Studio and start writing your robot code.
+A ready-to-open FTC project with the FTC SDK and the [EasyStack](https://easystack.duckdns.org/introduction) library already set up, plus one example OpMode for every area of the library. Download it, open it in Android Studio and start writing your robot code.
+
+[Documentation](https://easystack.duckdns.org/introduction) | [Installation guide](https://easystack.duckdns.org/installation) | [EasyLicense (get your key)](https://easystack.duckdns.org/easylicense)
 
 ## What is inside
 
 - `FtcRobotController`: the standard FTC SDK app module.
-- `TeamCode`: where your code goes. It already depends on EasyStack and contains the `quickstart` examples.
+- `TeamCode`: where your code goes. It already depends on EasyStack and contains two groups of examples: `quickstart` (a small complete robot) and `examples` (one file per area).
 - EasyStack `1.2.1`, added from Maven Central in `build.dependencies.gradle`:
 
 ```groovy
@@ -86,6 +88,18 @@ http://192.168.43.1:8090
 ```
 
 You will see your motors, sensors, subsystems and commands without writing any telemetry code, and you can tune values live.
+
+## Teams
+
+EasyStack is built by three FIRST teams working together:
+
+| Team | Number |
+|---|---|
+| Robotech | FTC 26914 |
+| SpaceTech | FTC 23504 |
+| WinT | 3794 |
+
+Questions, ideas or something missing? Reach out through the contacts on the [documentation site](https://easystack.duckdns.org/introduction).
 
 ## License
 
